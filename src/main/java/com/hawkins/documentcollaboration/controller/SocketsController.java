@@ -12,7 +12,7 @@ import java.util.List;
 @RestController
 public class SocketsController
 {
-	private static final int UPDATE_DELAY_IN_MILLISECONDS = 250;
+	private static final int UPDATE_DELAY_IN_MILLISECONDS = 30000;
 	
 	private static boolean isAlreadyRecording = false;
 	
